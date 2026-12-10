@@ -1,2 +1,29 @@
-# skills
-Les skills IA de Ma petite cuisine agile : mes recettes de terrain, prêtes à ouvrir dans ton assistant IA.
+# Les skills de Ma petite cuisine agile
+
+Mes recettes de terrain, mises en conserve : des skills à ouvrir dans ton assistant IA (Claude pour l'instant).
+
+Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://mapetitecuisineagile.com) : la recette pour comprendre, le skill pour passer à l'action.
+
+## Les skills
+
+| Skill | Pour qui | Version |
+|---|---|---|
+| [Plan de prise de poste](plan-de-prise-de-poste/) | Scrum Master, Agile Master : tes premiers pas dans ta nouvelle mission / job / rôle | 1.0.0 |
+
+## Installer un skill dans Claude
+
+1. Télécharge le .zip du skill dans les [versions publiées](../../releases).
+2. Dans Claude, ajoute-le à tes skills.
+3. Parle-lui de ta situation, par exemple : « je prends un nouveau poste ».
+
+Gratuit, sans compte.
+
+## Le mot de la cheffe
+
+Ce sont des pistes, pas l'expérience. Un skill ne rend pas compétent : essaie, observe, adapte à ta sauce et à ton contexte.
+
+## Versions
+
+Chaque skill a son propre numéro de version. Chaque version est publiée avec son .zip, sous l'étiquette `<skill>-v<version>` (par exemple `plan-de-prise-de-poste-v1.0.0`).
+
+Licence MIT : tu peux réutiliser et adapter librement.
