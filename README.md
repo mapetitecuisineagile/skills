@@ -14,6 +14,7 @@ Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://ma
 | [Design d'organisation](design-d-organisation/) | Agile Master, coach, manager : quand tu dois réorganiser un service ou passer à l'échelle | 1.0.0 |
 | [Accompagner vers l'autonomie](accompagner-vers-l-autonomie/) | Scrum Master, Agile Master : pour que ton équipe n'ait plus besoin de toi | 1.0.0 |
 | [Piloter l'amélioration continue](piloter-l-amelioration-continue/) | Scrum Master, Agile Master, coach : pour une équipe comme pour tout un domaine | 1.0.0 |
+| [Préparer un atelier](preparer-un-atelier/) | Scrum Master, Agile Master, facilitateur : avant chaque atelier | 1.0.0 |
 
 ## Installer un skill dans Claude
 
