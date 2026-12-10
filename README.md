@@ -9,6 +9,7 @@ Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://ma
 | Skill | Pour qui | Version |
 |---|---|---|
 | [Plan de prise de poste](plan-de-prise-de-poste/) | Scrum Master, Agile Master : tes premiers pas dans ta nouvelle mission / job / rôle | 1.0.0 |
+| [Poser un cadre](poser-un-cadre/) | Scrum Master, Agile Master : pour poser, ou reposer, le cadre de ton équipe | 1.0.0 |
 
 ## Installer un skill dans Claude
 
