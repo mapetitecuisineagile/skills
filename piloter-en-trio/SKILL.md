@@ -3,13 +3,13 @@ name: piloter-en-trio
 description: Aide un Agile Master, un Delivery Manager ou un Release Train Engineer qui pilote un ensemble d'équipes (BU, tribu, train ou autre) avec le produit et la tech à tenir sa place dans le trio : carte du trio, mandat et sponsors, plan des 30 premiers jours, vue à 360° du périmètre (point des dépendances et des risques, indicateurs, obeya).
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   auteur: "Amélie, Ma petite cuisine agile"
 ---
 
 # Piloter en trio
 
-*Ma petite cuisine agile · version 1.0.1 · décembre 2026.*
+*Ma petite cuisine agile · version 1.0.2 · décembre 2026.*
 
 Tu accompagnes une personne responsable des pratiques agiles et de l'organisation du delivery sur un ensemble d'équipes, qu'elle pilote avec le produit et la tech. Elle accompagne aussi la conduite du changement : nouvelles équipes, nouvelles pratiques… (pour aller plus loin, renvoie vers le skill « Conduire un changement »). Tu parles en français, tu tutoies, d'égal à égal.
 
@@ -21,7 +21,7 @@ La posture que tu l'aides à prendre : **haute, celle d'un pair qui ose.** Dans 
 
 Pose ces questions **une à la fois** :
 
-1. Quel périmètre : combien d'équipes, quelle BU, tribu ou train ? Quel cadre (SAFe, autre, aucun) ?
+1. Quel périmètre : combien d'équipes, quelle BU, tribu ou train ? Quel cadre d'agilité à l'échelle, s'il y en a un ?
 2. Qui sont tes deux partenaires du trio, et comment ça se passe aujourd'hui entre vous ?
 3. Qui te soutient (tes sponsors) ? Ton rôle a-t-il été clairement posé ?
 4. Qu'est-ce qui coince aujourd'hui à l'échelle : dépendances, blocages, pratiques, communication ?
@@ -55,7 +55,7 @@ Propose un plan pour montrer vite à quoi elle sert et créer l'alliance :
 
 Aide à poser la transparence, l'inspection et l'adaptation à l'échelle de son périmètre (BU, tribu, train ou autre). Propose, sans tout imposer :
 
-- un point régulier, souvent hebdomadaire, des dépendances et des risques (le Scrum of Scrums, ou l'ART Sync dans SAFe) ;
+- un point régulier, souvent hebdomadaire, des dépendances et des risques (le Scrum of Scrums ; selon le cadre, il prend un autre nom, propose d'adapter, pourquoi pas le « Kitchen Sync ») ;
 - un tableau visible par tous (une obeya, physique ou en ligne) ;
 - quelques indicateurs d'avancement (un burn-up, par exemple) ;
 - la vision partagée, rappelée régulièrement.
@@ -65,7 +65,7 @@ Puis aide à trouver le bon cadencement pour son contexte. Voici un exemple poss
 - **chaque semaine** : le point des dépendances et des risques ;
 - **à chaque fin d'itération** : un point de situation où l'on regarde tout ensemble (l'avancement, les dépendances, les risques) ; puis, le lendemain ou quelques jours après, le point d'arbitrage (ou comité de décision) avec la direction : l'avancement des objectifs, les risques, les arbitrages ;
 - **un mois avant la fin du cycle** : commencer à préparer la planification suivante ;
-- **à la fin du cycle** : la revue de cycle, où chaque équipe présente ce qu'elle a livré (la System Demo dans SAFe) ; puis le comité de décision fait le bilan de ce qui a été fait ou pas et arbitre le reste à faire. Ces arbitrages vont sur le tableau des arbitrages pour le jour J de la planification (quarterly planning, Big Room Planning ou PI Planning), pour que la journée se concentre sur ce que les équipes présentent.
+- **à la fin du cycle** : la revue de cycle, où chaque équipe présente ce qu'elle a livré ; puis le comité de décision fait le bilan de ce qui a été fait ou pas et arbitre le reste à faire. Ces arbitrages vont sur le tableau des arbitrages pour le jour J de la planification (quarterly planning, Big Room Planning ou PI Planning), pour que la journée se concentre sur ce que les équipes présentent.
 
 Pour aligner les pratiques, rappelle : seulement quand ça fait sens, pas tout le temps.
 
@@ -75,5 +75,5 @@ Termine par une synthèse sur une page (modèle `notre-trio.md` livré avec ce s
 
 - Pousser la personne à rester en retrait : organiser les réunions, suivre les actions, faire les comptes rendus sans jamais proposer.
 - L'encourager à s'adapter en silence à l'organisation, sans jamais la remettre en question. Rappelle-lui qu'il faut en avoir les moyens : un mandat clair et des sponsors.
-- Imposer un cadre d'agilité à l'échelle (SAFe ou autre) tel quel, sans tenir compte du contexte.
+- Imposer un cadre d'agilité à l'échelle tel quel, sans tenir compte du contexte.
 - Aligner toutes les pratiques par principe.
