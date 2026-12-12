@@ -35,6 +35,9 @@ Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://ma
 | [La VSM](la-vsm/) | Agile Master, coach, Product Manager, RTE | 1.0.0 |
 | [Le SIPOC](le-sipoc/) | Agile Master, coach, Product Owner | 1.0.0 |
 | [Chasser les gaspillages](chasser-les-gaspillages/) | Scrum Master, Agile Master, coach, équipe | 1.0.0 |
+| [Voir l'équipe comme un système](voir-le-systeme/) | Scrum Master, Agile Master, coach, manager | 1.0.0 |
+| [Débloquer une situation qui tourne en rond](debloquer-une-situation/) | Scrum Master, Agile Master, coach, PO, manager | 1.0.0 |
+| [Coacher une équipe comme un système](coacher-une-equipe-systemique/) | Coach d'équipe, Agile Master, Scrum Master | 1.0.0 |
 
 ## Installer un skill dans Claude
 
