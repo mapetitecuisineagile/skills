@@ -31,6 +31,10 @@ Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://ma
 | [Gérer les dépendances et les risques](gerer-les-dependances-et-les-risques/) | Agile Master, Release Train Engineer, Delivery Manager : quand plusieurs équipes dépendent les unes des autres | 1.0.4 |
 | [Aligner les pratiques](aligner-les-pratiques/) | Agile Master, coach, Release Train Engineer : quand plusieurs équipes doivent travailler ensemble | 1.0.2 |
 | [Donner et recevoir du feedback](donner-et-recevoir-du-feedback/) | Scrum Master, Agile Master, manager, et tout le monde : avant un feedback qui compte | 1.0.0 |
+| [Mettre en place Kanban](mettre-en-place-kanban/) | Scrum Master, Agile Master, équipe | 1.0.0 |
+| [La VSM](la-vsm/) | Agile Master, coach, Product Manager, RTE | 1.0.0 |
+| [Le SIPOC](le-sipoc/) | Agile Master, coach, Product Owner | 1.0.0 |
+| [Chasser les gaspillages](chasser-les-gaspillages/) | Scrum Master, Agile Master, coach, équipe | 1.0.0 |
 
 ## Installer un skill dans Claude
 
