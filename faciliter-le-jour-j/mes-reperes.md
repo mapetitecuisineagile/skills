@@ -6,6 +6,7 @@
 - **L'objectif :**
 - **L'agenda :**
 - **Les règles du jour :**
+- **À distance :** caméra allumée, présence ; si on a autre chose à faire, on prévient et on revient ; on ne vient pas si on ne veut pas venir.
 - **Le check-in :**
 
 ## Mes phrases pour les moments délicats

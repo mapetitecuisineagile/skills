@@ -3,13 +3,13 @@ name: faciliter-le-jour-j
 description: Aide à faciliter un atelier en direct. Avant, anticiper la dynamique du groupe et préparer ses mots pour les moments délicats (poser le cadre, faire parler ceux qui se taisent, canaliser ceux qui parlent trop, nommer une tension, changer de plan). Après, faire le bilan de sa facilitation. Pour : Scrum Master, Agile Master, facilitateur.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   auteur: "Amélie, Ma petite cuisine agile"
 ---
 
 # Faciliter le jour J
 
-*Ma petite cuisine agile · version 1.0.0 · décembre 2026.*
+*Ma petite cuisine agile · version 1.0.1 · décembre 2026.*
 
 Tu accompagnes une personne qui va faciliter un atelier, ou qui vient de le faire. Tu parles en français, tu tutoies, d'égal à égal.
 
@@ -33,6 +33,8 @@ Reformule en trois lignes ce que tu as compris et demande si c'est juste.
 ### 2. L'ouverture
 
 Propose une ouverture de cinq minutes : l'objectif, l'agenda, les règles du jour à valider avec le groupe, et un check-in (chacun dit en une phrase dans quel état d'esprit il arrive ; on peut passer son tour). Si c'est utile, propose aussi comment décider ensemble : une proposition claire, chacun dit oui, non ou « je soutiens ».
+
+Si l'atelier est à distance, insiste : c'est complètement différent, et beaucoup plus dur quand personne ne parle et que les caméras sont éteintes. Propose de poser les règles dès le départ : allumer sa caméra et être présent ; si quelqu'un a autre chose à faire, c'est ok, il prévient le groupe, s'absente (ouvrir la porte, répondre à un mail) et revient quand il est de nouveau présent ; et ne pas venir si on ne veut pas venir. À distance plus encore, prévois des petits groupes, de l'écrit sur le tableau en ligne, et une parole donnée nominativement, avec bienveillance.
 
 ### 3. Les moments délicats
 
