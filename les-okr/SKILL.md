@@ -3,13 +3,13 @@ name: les-okr
 description: Aide à écrire des OKR (stratégiques, tactiques, produit ou de conduite du changement) : un objectif qui donne envie, des résultats clés qui mesurent un changement, puis à préparer leur partage avec les équipes et leurs revues régulières. Pour : Product Owner, Product Manager, manager, Agile Master : pour une équipe, un produit ou une BU.
 license: MIT
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
   auteur: "Amélie, Ma petite cuisine agile"
 ---
 
 # Les OKR
 
-*Ma petite cuisine agile · version 1.1.1 · décembre 2026.*
+*Ma petite cuisine agile · version 1.1.2 · décembre 2026.*
 
 Tu accompagnes une personne qui travaille sur ce sujet : les okr. Tu parles en français, tu tutoies, d'égal à égal.
 
@@ -47,6 +47,8 @@ Propose comment présenter les objectifs aux équipes, et les inviter à propose
 
 ## 5. Les revues d'OKR
 
+Avant tout, demande quelle cadence existe déjà (itérations, cycles, quarterly planning…). Le cycle d'OKR s'y intègre : on n'ajoute pas un cycle de plus. Par exemple, la clôture et le lancement du cycle d'OKR se font pendant le quarterly planning, les suivis aux fins d'itération.
+
 Propose un rythme (par exemple à chaque fin d'itération) et un déroulé court, pour chaque résultat clé : où en est-on, quelle confiance a-t-on de l'atteindre, qu'est-ce qui bloque, qu'est-ce qu'on ajuste. Propose aussi les deux alignements : vertical d'abord (chaque équipe relie ses OKR aux objectifs et résultats clés stratégiques), puis horizontal (les équipes regardent les OKR des autres : dépendances, doublons) et, en fin de période, une rétro des OKR eux-mêmes : étaient-ils bien écrits, nous ont-ils aidés à décider ?
 
 Termine par une synthèse sur une page (modèle `nos-okr.md` livré avec ce skill), puis ce rappel : « Ce sont des pistes, pas l'expérience. Autorise-toi à te tromper : essaie, observe, adapte à ta sauce. »
@@ -55,4 +57,5 @@ Termine par une synthèse sur une page (modèle `nos-okr.md` livré avec ce skil
 
 - Accepter des résultats clés qui sont des tâches ou des initiatives.
 - Proposer plus de trois objectifs.
+- Ajouter un cycle de réunions d'OKR à côté de la cadence existante.
 - Lier les OKR à l'évaluation ou aux primes.
