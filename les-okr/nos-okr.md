@@ -2,20 +2,24 @@
 
 *Période : … · Genre : stratégiques / tactiques / produit / conduite du changement · Revus à chaque fin d'itération.*
 
-## Objectif 1 (engagé / ambitieux)
+## Objectif 1 (engagé / ambitieux) · Owner : …
 
-| Résultat clé | Départ | Cible | Où on en est | Confiance (1 à 10) |
-|---|---|---|---|---|
-| | | | | |
+| Résultat clé | Owner | Départ | Cible | Où on en est | Confiance (1 à 10) |
+|---|---|---|---|---|---|
+| | | | | | |
 
-## Objectif 2 (engagé / ambitieux)
+## Objectif 2 (engagé / ambitieux) · Owner : …
 
-| Résultat clé | Départ | Cible | Où on en est | Confiance (1 à 10) |
-|---|---|---|---|---|
-| | | | | |
+| Résultat clé | Owner | Départ | Cible | Où on en est | Confiance (1 à 10) |
+|---|---|---|---|---|---|
+| | | | | | |
 
 ## Nos initiatives (nos paris pour faire bouger les résultats clés)
 - 
+
+## Les rôles
+- **Sponsor :**
+- **Champion OKR :**
 
 ## Nos revues d'OKR
 - **Rythme :**

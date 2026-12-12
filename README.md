@@ -14,7 +14,7 @@ Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://ma
 | [Mesurer un changement](mesurer-un-changement/) | Agile Master, coach, chef de projet : quand tu accompagnes un changement | 1.0.0 |
 | [Le rôle du PO](le-role-du-po/) | Product Owner, Product Manager, ou Scrum Master qui accompagne un PO | 1.0.0 |
 | [Décrire et mesurer l'impact](decrire-et-mesurer-l-impact/) | Product Owner, Product Manager : relier la vision à l'impact | 1.0.0 |
-| [Les OKR](les-okr/) | Product Owner, Product Manager, manager, Agile Master | 1.2.0 |
+| [Les OKR](les-okr/) | Product Owner, Product Manager, manager, Agile Master | 1.2.1 |
 | [Les formats de roadmap](les-formats-de-roadmap/) | Product Owner, Product Manager | 1.1.0 |
 | [Les outils de discovery](les-outils-de-discovery/) | Product Owner, Product Manager, designer | 1.0.0 |
 | [Le double diamant](le-double-diamant/) | Product Owner, Product Manager, designer, facilitateur | 1.0.0 |
