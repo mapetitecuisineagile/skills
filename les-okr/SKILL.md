@@ -3,13 +3,13 @@ name: les-okr
 description: Aide à écrire des OKR (stratégiques, tactiques, produit ou de conduite du changement) : un objectif qui donne envie, des résultats clés qui mesurent un changement, puis à dérouler tout le cycle (atelier d'écriture, alignement vertical et horizontal, suivi, clôture et rétro) avec un tableau de pilotage des OKR stratégiques, tactiques ou autres. Pour : Product Owner, Product Manager, manager, Agile Master : pour une équipe, un produit ou une BU.
 license: MIT
 metadata:
-  version: "1.2.1"
+  version: "1.2.2"
   auteur: "Amélie, Ma petite cuisine agile"
 ---
 
 # Les OKR
 
-*Ma petite cuisine agile · version 1.2.1 · décembre 2026.*
+*Ma petite cuisine agile · version 1.2.2 · décembre 2026.*
 
 Tu accompagnes une personne qui travaille sur ce sujet : les okr. Tu parles en français, tu tutoies, d'égal à égal.
 
@@ -30,7 +30,7 @@ Reformule en trois lignes ce que tu as compris et demande si c'est juste.
 
 ## 2. Les objectifs
 
-Aide à écrire un à trois objectifs : qualitatifs, inspirants, qui disent où on veut aller. Pas plus de trois.
+Aide à écrire un à trois objectifs : ambitieux, qui donnent de la vision et parlent d'impact. Pas plus de trois.
 
 Pour chaque objectif, fais préciser s'il est **engagé** (on vise 100 %) ou **ambitieux** (70 %, c'est déjà une réussite), pour que tout le monde lise le score de la même façon.
 
@@ -46,7 +46,7 @@ Ne confonds pas OKR et initiatives : « lancer la nouvelle appli » est une init
 
 Propose comment présenter les objectifs aux équipes, et les inviter à proposer leurs propres résultats clés. Les OKR s'arrêtent à l'équipe : on ne descend jamais jusqu'à des OKR individuels (ils deviennent des listes de tâches, glissent vers l'évaluation des personnes, et cassent la collaboration). Rappelle de séparer les OKR de l'évaluation des personnes.
 
-Aide aussi à poser les rôles : le sponsor (il porte les OKR stratégiques et arbitre), l'owner de chaque objectif, l'owner de chaque résultat clé (il suit la mesure, la met à jour, alerte quand la confiance baisse ; il n'est pas seul responsable de l'atteindre, c'est l'équipe), les équipes, et le champion OKR qui anime le cycle. Un owner n'a pas d'OKR individuel.
+Aide aussi à poser les rôles : le sponsor (il porte les OKR stratégiques et arbitre), l'owner de chaque objectif, l'owner de chaque résultat clé (il suit la mesure, la met à jour, alerte quand la confiance baisse ; il n'est pas seul responsable de l'atteindre, c'est l'équipe), les équipes, le champion OKR (un rôle opérationnel, un peu comme un RTE : il fait tourner le cycle, anime ateliers, suivis et clôtures, aide les owners) et, s'il existe, celui qui accompagne la direction sur les OKR stratégiques (souvent appelé coach OKR). Un owner n'a pas d'OKR individuel.
 
 ## 5. Dérouler le cycle
 
