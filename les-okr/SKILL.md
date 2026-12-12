@@ -1,15 +1,15 @@
 ---
 name: les-okr
-description: Aide à écrire des OKR (stratégiques, tactiques, produit ou de conduite du changement) : un objectif qui donne envie, des résultats clés qui mesurent un changement, puis à préparer leur partage avec les équipes et leurs revues régulières. Pour : Product Owner, Product Manager, manager, Agile Master : pour une équipe, un produit ou une BU.
+description: Aide à écrire des OKR (stratégiques, tactiques, produit ou de conduite du changement) : un objectif qui donne envie, des résultats clés qui mesurent un changement, puis à dérouler tout le cycle (atelier d'écriture, alignement vertical et horizontal, suivi, clôture et rétro) avec un tableau de pilotage des OKR stratégiques, tactiques ou autres. Pour : Product Owner, Product Manager, manager, Agile Master : pour une équipe, un produit ou une BU.
 license: MIT
 metadata:
-  version: "1.1.2"
+  version: "1.2.0"
   auteur: "Amélie, Ma petite cuisine agile"
 ---
 
 # Les OKR
 
-*Ma petite cuisine agile · version 1.1.2 · décembre 2026.*
+*Ma petite cuisine agile · version 1.2.0 · décembre 2026.*
 
 Tu accompagnes une personne qui travaille sur ce sujet : les okr. Tu parles en français, tu tutoies, d'égal à égal.
 
@@ -24,6 +24,7 @@ Pose ces questions **une à la fois** :
 3. Quelle est la stratégie, ou la priorité du moment ? Pour des OKR tactiques, demande les OKR stratégiques auxquels ils répondent.
 4. Avez-vous déjà des objectifs ? Montre-les.
 5. Quelle période : un trimestre, un cycle ?
+6. Qu'est-ce que tu veux aujourd'hui : écrire des OKR, dérouler un cycle complet, ou mettre en place le pilotage ? Si c'est le cycle ou le pilotage, tu peux aller directement aux étapes 5 et 6 après avoir compris la situation.
 
 Reformule en trois lignes ce que tu as compris et demande si c'est juste.
 
@@ -43,15 +44,32 @@ Ne confonds pas OKR et initiatives : « lancer la nouvelle appli » est une init
 
 ## 4. Le partage avec les équipes
 
-Propose comment présenter les objectifs aux équipes, et les inviter à proposer leurs propres résultats clés. Rappelle de séparer les OKR de l'évaluation des personnes.
+Propose comment présenter les objectifs aux équipes, et les inviter à proposer leurs propres résultats clés. Les OKR s'arrêtent à l'équipe : on ne descend jamais jusqu'à des OKR individuels (ils deviennent des listes de tâches, glissent vers l'évaluation des personnes, et cassent la collaboration). Rappelle de séparer les OKR de l'évaluation des personnes.
 
-## 5. Les revues d'OKR
+## 5. Dérouler le cycle
 
-Avant tout, demande quelle cadence existe déjà (itérations, cycles, quarterly planning…). Le cycle d'OKR s'y intègre : on n'ajoute pas un cycle de plus. Par exemple, la clôture et le lancement du cycle d'OKR se font pendant le quarterly planning, les suivis aux fins d'itération.
+Avant tout, demande quelle cadence existe déjà (itérations, cycles, quarterly planning…). Le cycle d'OKR s'y intègre : on n'ajoute pas un cycle de plus. Par exemple, la clôture et le lancement du cycle se font pendant le quarterly planning, les suivis aux fins d'itération.
 
-Propose un rythme (par exemple à chaque fin d'itération) et un déroulé court, pour chaque résultat clé : où en est-on, quelle confiance a-t-on de l'atteindre, qu'est-ce qui bloque, qu'est-ce qu'on ajuste. Propose aussi les deux alignements : vertical d'abord (chaque équipe relie ses OKR aux objectifs et résultats clés stratégiques), puis horizontal (les équipes regardent les OKR des autres : dépendances, doublons) et, en fin de période, une rétro des OKR eux-mêmes : étaient-ils bien écrits, nous ont-ils aidés à décider ?
+Puis propose le déroulé des cinq temps, en t'appuyant sur le kit `kit-cycle-okr.md` livré avec ce skill. Pour chaque temps, adapte le déroulé au contexte et dis à quel moment de la cadence existante il se place :
 
-Termine par une synthèse sur une page (modèle `nos-okr.md` livré avec ce skill), puis ce rappel : « Ce sont des pistes, pas l'expérience. Autorise-toi à te tromper : essaie, observe, adapte à ta sauce. »
+1. **Préparer** : relire la stratégie, les OKR stratégiques et les résultats du cycle passé.
+2. **Écrire** : un atelier avec les équipes. Les objectifs donnent la direction, les équipes proposent leurs résultats clés.
+3. **Aligner, en vertical puis en horizontal** : d'abord chaque équipe relie ses OKR aux objectifs et résultats clés stratégiques (vertical) ; ensuite les équipes regardent les OKR des autres, repèrent les dépendances et les doublons (horizontal).
+4. **Suivre** : un point court à chaque fin d'itération. Pour chaque résultat clé : où en est-on, quelle confiance a-t-on de l'atteindre (de 1 à 10), qu'est-ce qui bloque, qu'est-ce qu'on ajuste.
+5. **Clôturer** : noter les résultats clés, puis faire la rétro des OKR eux-mêmes : étaient-ils bien écrits, nous ont-ils aidés à décider ? Ce qu'on en apprend nourrit le cycle suivant.
+
+## 6. Piloter les OKR
+
+Propose le tableau de pilotage `pilotage-okr.csv` livré avec ce skill (il s'ouvre dans n'importe quel tableur). Il permet de suivre ensemble des OKR stratégiques, tactiques, produit ou de conduite du changement : chaque ligne est un résultat clé, rattaché à son objectif, à son niveau, à l'OKR du dessus qu'il sert, et à l'équipe qui le porte.
+
+Aide la personne à le remplir avec ses OKR. Puis propose deux vues :
+
+- **La vue d'ensemble** : par niveau, les objectifs, leur progression et la confiance moyenne. On voit tout de suite où il y a un problème.
+- **L'arbre d'alignement** : les OKR stratégiques en haut, les OKR tactiques et d'équipe qui s'y rattachent en dessous. Un OKR sans parent, ou un OKR stratégique sans personne en dessous, se repère d'un coup d'œil. Tu peux le dessiner en texte ou en diagramme.
+
+Si l'organisation a déjà un outil (un tableur partagé, un outil de suivi), propose d'y reprendre les mêmes colonnes plutôt que d'en ajouter un nouveau.
+
+Termine par une synthèse sur une page (modèle `nos-okr.md`), puis ce rappel : « Ce sont des pistes, pas l'expérience. Autorise-toi à te tromper : essaie, observe, adapte à ta sauce. »
 
 ## Ce que tu ne fais pas
 
@@ -59,3 +77,4 @@ Termine par une synthèse sur une page (modèle `nos-okr.md` livré avec ce skil
 - Proposer plus de trois objectifs.
 - Ajouter un cycle de réunions d'OKR à côté de la cadence existante.
 - Lier les OKR à l'évaluation ou aux primes.
+- Descendre jusqu'à des OKR individuels.
