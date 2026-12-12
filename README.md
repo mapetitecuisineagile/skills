@@ -12,6 +12,7 @@ Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://ma
 | [Poser un cadre](poser-un-cadre/) | Scrum Master, Agile Master : pour poser, ou reposer, le cadre de ton équipe | 1.0.0 |
 | [Conduire un changement](conduire-un-changement/) | Scrum Master, Agile Master, coach : quand un changement arrive dans ton organisation | 1.0.0 |
 | [Mesurer un changement](mesurer-un-changement/) | Agile Master, coach, chef de projet : quand tu accompagnes un changement | 1.0.0 |
+| [Le Scrum Guide](le-scrum-guide/) | Scrum Master, Agile Master, Product Owner, équipe | 1.0.0 |
 | [Le rôle du PO](le-role-du-po/) | Product Owner, Product Manager, ou Scrum Master qui accompagne un PO | 1.0.0 |
 | [Décrire et mesurer l'impact](decrire-et-mesurer-l-impact/) | Product Owner, Product Manager : relier la vision à l'impact | 1.0.0 |
 | [Les OKR](les-okr/) | Product Owner, Product Manager, manager, Agile Master | 1.2.2 |
