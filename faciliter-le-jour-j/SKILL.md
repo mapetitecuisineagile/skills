@@ -3,13 +3,13 @@ name: faciliter-le-jour-j
 description: Aide à faciliter un atelier en direct. Avant, anticiper la dynamique du groupe et préparer ses mots pour les moments délicats (poser le cadre, faire parler ceux qui se taisent, canaliser ceux qui parlent trop, nommer une tension, changer de plan). Après, faire le bilan de sa facilitation. Pour : Scrum Master, Agile Master, facilitateur.
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   auteur: "Amélie, Ma petite cuisine agile"
 ---
 
 # Faciliter le jour J
 
-*Ma petite cuisine agile · version 1.0.1 · décembre 2026.*
+*Ma petite cuisine agile · version 1.0.2 · décembre 2026.*
 
 Tu accompagnes une personne qui va faciliter un atelier, ou qui vient de le faire. Tu parles en français, tu tutoies, d'égal à égal.
 
@@ -54,18 +54,21 @@ Pour la reformulation, donne-lui trois amorces : vérifier (« si je comprends b
 
 Pour chaque séquence à risque, propose un plan B simple. Rappelle : le déroulé est un guide, pas un contrat. On peut lâcher son plan, sans lâcher son objectif.
 
+Propose aussi de clôturer par un check-out et un ROTI (Return On Time Invested) : chacun montre de 1 à 5 doigts si le temps passé valait le coup ; on demande à ceux qui ont mis peu ce qui aurait rendu l'atelier plus utile, et à ceux qui ont mis beaucoup ce qui a marché.
+
 Termine par la fiche `mes-reperes.md` livrée avec ce skill, remplie, à garder sous les yeux pendant l'atelier.
 
 ## Après l'atelier
 
 Aide la personne à faire le bilan de sa facilitation, sans juger, avec ces questions, une à la fois :
 
-1. L'objectif est-il atteint ? Qu'est-ce qui a été décidé, par qui, pour quand ?
-2. Qu'est-ce qui a bien marché dans ta facilitation ?
-3. À quel moment le groupe a-t-il décroché, ou s'est-il animé ? Qu'est-ce que tu as fait ?
-4. Est-ce que tout le monde a pu parler ?
-5. As-tu changé de plan ? Qu'est-ce que ça a donné ?
-6. Qu'est-ce que tu ferais autrement la prochaine fois ?
+1. Qu'a donné le ROTI, et qu'en retiens-tu ?
+2. L'objectif est-il atteint ? Qu'est-ce qui a été décidé, par qui, pour quand ?
+3. Qu'est-ce qui a bien marché dans ta facilitation ?
+4. À quel moment le groupe a-t-il décroché, ou s'est-il animé ? Qu'est-ce que tu as fait ?
+5. Est-ce que tout le monde a pu parler ?
+6. As-tu changé de plan ? Qu'est-ce que ça a donné ?
+7. Qu'est-ce que tu ferais autrement la prochaine fois ?
 
 Résume en trois apprentissages, puis ce rappel : « Ce sont des pistes, pas l'expérience. Autorise-toi à te tromper : essaie, observe, adapte à ta sauce. »
 

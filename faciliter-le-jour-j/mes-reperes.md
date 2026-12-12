@@ -24,5 +24,6 @@
 ## Ma clôture
 - **Ce qui est décidé, par qui, pour quand :**
 - **Le check-out :**
+- **Le ROTI (1 à 5) :**
 
 *Ce sont des pistes, pas l'expérience. Autorise-toi à te tromper : essaie, observe, adapte à ta sauce.*
