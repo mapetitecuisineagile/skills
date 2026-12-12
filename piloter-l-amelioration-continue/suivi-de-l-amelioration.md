@@ -1,6 +1,6 @@
 # Le suivi de notre amélioration
 
-*Équipe ou domaine : … · Mis à jour au fil de l'eau.*
+*Équipe ou ensemble d'équipes : … · Mis à jour au fil de l'eau.*
 
 ## Les gaspillages repérés
 
