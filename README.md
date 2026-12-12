@@ -11,6 +11,7 @@ Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://ma
 | [Plan de prise de poste](plan-de-prise-de-poste/) | Scrum Master, Agile Master : tes premiers pas dans ta nouvelle mission / job / rôle | 1.0.0 |
 | [Poser un cadre](poser-un-cadre/) | Scrum Master, Agile Master : pour poser, ou reposer, le cadre de ton équipe | 1.0.0 |
 | [Conduire un changement](conduire-un-changement/) | Scrum Master, Agile Master, coach : quand un changement arrive dans ton organisation | 1.0.0 |
+| [Mesurer un changement](mesurer-un-changement/) | Agile Master, coach, chef de projet : quand tu accompagnes un changement | 1.0.0 |
 | [Design d'organisation](design-d-organisation/) | Agile Master, coach, manager : quand tu dois réorganiser un service ou passer à l'échelle | 1.0.1 |
 | [Accompagner vers l'autonomie](accompagner-vers-l-autonomie/) | Scrum Master, Agile Master : pour que ton équipe n'ait plus besoin de toi | 1.0.0 |
 | [Piloter l'amélioration continue](piloter-l-amelioration-continue/) | Scrum Master, Agile Master, coach : pour une équipe comme pour tout un ensemble d'équipes | 1.0.1 |
