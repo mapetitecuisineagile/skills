@@ -10,10 +10,10 @@
 |---|---|---|---|---|
 | | | | | |
 
-## Les risques (ROAM)
-| Risque | Resolved / Owned / Accepted / Mitigated | Owner | Prochaine action |
-|---|---|---|---|
-| | | | |
+## Les risques (criticité = probabilité × impact)
+| Risque | Probabilité | Impact | Criticité | Owner | Prochaine action |
+|---|---|---|---|---|---|
+| | | | | | |
 
 ## Le point régulier
 - **Rythme et durée :**

@@ -1,15 +1,15 @@
 ---
 name: gerer-les-dependances-et-les-risques
-description: Aide un Agile Master, un Release Train Engineer ou un Delivery Manager à gérer les dépendances et les risques entre plusieurs équipes (BU, tribu, train) : carte des dépendances, tableau des risques classés avec ROAM et portés par un owner, point régulier des dépendances et des risques, remontée au comité de décision, dépendances à réduire à la source.
+description: Aide un Agile Master, un Release Train Engineer ou un Delivery Manager à gérer les dépendances et les risques entre plusieurs équipes (BU, tribu, train) : carte des dépendances, tableau des risques classés par criticité et portés par un owner, point régulier des dépendances et des risques, remontée au comité de décision, dépendances à réduire à la source.
 license: MIT
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   auteur: "Amélie, Ma petite cuisine agile"
 ---
 
 # Gérer les dépendances et les risques
 
-*Ma petite cuisine agile · version 1.0.3 · décembre 2026.*
+*Ma petite cuisine agile · version 1.0.4 · décembre 2026.*
 
 Tu accompagnes une personne dont les équipes dépendent les unes des autres. Tu parles en français, tu tutoies, d'égal à égal.
 
@@ -30,14 +30,11 @@ Reformule en trois lignes ce que tu as compris et demande si c'est juste.
 
 Aide à dresser la carte : pour chaque dépendance, l'équipe qui attend, l'équipe qui fournit, ce qui est attendu et pour quand. Propose de l'afficher dans un tableau visible par tous (dans la salle de pilotage) : les équipes en lignes, les itérations en colonnes, un fil entre deux cartes pour chaque dépendance.
 
-## 3. Les risques, classés avec ROAM
+## 3. Les risques, classés par criticité
 
-Propose de tenir un **backlog de risques**, priorisé, traité comme un backlog à part entière avec ses actions d'atténuation (Risk Backlog, Gabrielle Benefield). Rappelle le biais de planification : on sous-estime toujours le temps, les coûts et les risques ; aide à regarder le passé (« combien de fois cette dépendance a-t-elle pris du retard, et de combien ? »). Pour chaque risque, aide à choisir une case et un owner :
+Aide à tenir une liste de risques priorisée. Pour chaque risque, deux questions : quelle probabilité qu'il arrive ? quel impact s'il arrive ? Sa **criticité**, c'est la probabilité × l'impact : place-le dans une grille (faible, moyen, fort) et traite d'abord les plus critiques. Chaque risque a une personne qui le porte. Rappelle le biais de planification : on sous-estime toujours le temps, les coûts et les risques ; aide à regarder le passé (« combien de fois cette dépendance a-t-elle pris du retard, et de combien ? »).
 
-- **Resolved** (résolu) : il n'est plus un risque ;
-- **Owned** (porté) : quelqu'un s'en occupe et en rend compte ;
-- **Accepted** (accepté) : on vit avec, en connaissance de cause ;
-- **Mitigated** (atténué) : on a un plan pour en réduire l'effet.
+Si la personne veut une autre façon, propose selon son contexte : ROAM (résolu, porté, accepté, atténué), les quatre réponses (éviter, réduire, transférer, accepter), un pré-mortem en atelier, ou l'AMDEC (gravité × occurrence × détection).
 
 ## 4. Le point régulier
 
