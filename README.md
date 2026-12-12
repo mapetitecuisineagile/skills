@@ -16,7 +16,7 @@ Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://ma
 | [Piloter l'amélioration continue](piloter-l-amelioration-continue/) | Scrum Master, Agile Master, coach : pour une équipe comme pour tout un ensemble d'équipes | 1.0.1 |
 | [Préparer un atelier](preparer-un-atelier/) | Scrum Master, Agile Master, facilitateur : avant chaque atelier | 1.0.0 |
 | [Piloter en trio](piloter-en-trio/) | Agile Master, Delivery Manager, Release Train Engineer : quand tu pilotes un ensemble d'équipes avec le produit et la tech | 1.0.1 |
-| [Piloter l'amélioration continue à l'échelle](piloter-l-amelioration-continue-a-l-echelle/) | Agile Master, coach, Release Train Engineer : quand tu pilotes l'amélioration continue sur plusieurs équipes | 1.0.0 |
+| [Piloter l'amélioration continue à l'échelle](piloter-l-amelioration-continue-a-l-echelle/) | Agile Master, coach, Release Train Engineer : quand tu pilotes l'amélioration continue sur plusieurs équipes | 1.0.1 |
 | [Gérer les dépendances et les risques](gerer-les-dependances-et-les-risques/) | Agile Master, Release Train Engineer, Delivery Manager : quand plusieurs équipes dépendent les unes des autres | 1.0.0 |
 | [Aligner les pratiques](aligner-les-pratiques/) | Agile Master, coach, Release Train Engineer : quand plusieurs équipes doivent travailler ensemble | 1.0.0 |
 
