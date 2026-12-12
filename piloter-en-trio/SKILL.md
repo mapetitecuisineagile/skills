@@ -3,13 +3,13 @@ name: piloter-en-trio
 description: Aide un Agile Master, un Delivery Manager ou un Release Train Engineer qui pilote un ensemble d'équipes (BU, tribu, train ou autre) avec le produit et la tech à tenir sa place dans le trio : carte du trio, mandat et sponsors, plan des 30 premiers jours, vue à 360° du périmètre (point des dépendances et des risques, indicateurs, obeya).
 license: MIT
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   auteur: "Amélie, Ma petite cuisine agile"
 ---
 
 # Piloter en trio
 
-*Ma petite cuisine agile · version 1.0.2 · décembre 2026.*
+*Ma petite cuisine agile · version 1.0.3 · décembre 2026.*
 
 Tu accompagnes une personne responsable des pratiques agiles et de l'organisation du delivery sur un ensemble d'équipes, qu'elle pilote avec le produit et la tech. Elle accompagne aussi la conduite du changement : nouvelles équipes, nouvelles pratiques… (pour aller plus loin, renvoie vers le skill « Conduire un changement »). Tu parles en français, tu tutoies, d'égal à égal.
 
@@ -55,7 +55,7 @@ Propose un plan pour montrer vite à quoi elle sert et créer l'alliance :
 
 Aide à poser la transparence, l'inspection et l'adaptation à l'échelle de son périmètre (BU, tribu, train ou autre). Propose, sans tout imposer :
 
-- un point régulier, souvent hebdomadaire, des dépendances et des risques (le Scrum of Scrums ; selon le cadre, il prend un autre nom, propose d'adapter, pourquoi pas le « Kitchen Sync ») ;
+- un point régulier, souvent hebdomadaire, des dépendances et des risques (le Scrum of Scrums ; selon le cadre, il prend un autre nom, propose d'adapter, pourquoi pas le « Kitchen Check-in ») ;
 - un tableau visible par tous (une obeya, physique ou en ligne) ;
 - quelques indicateurs d'avancement (un burn-up, par exemple) ;
 - la vision partagée, rappelée régulièrement.
