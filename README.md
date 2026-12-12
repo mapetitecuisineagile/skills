@@ -19,7 +19,7 @@ Chaque skill accompagne une recette du site [Ma petite cuisine agile](https://ma
 | [Les outils de discovery](les-outils-de-discovery/) | Product Owner, Product Manager, designer | 1.0.0 |
 | [Le double diamant](le-double-diamant/) | Product Owner, Product Manager, designer, facilitateur | 1.0.0 |
 | [Le story mapping et le MVP](le-story-mapping-et-le-mvp/) | Product Owner, Product Manager, équipe | 1.1.0 |
-| [Mesurer le time to market et le lead time](mesurer-le-time-to-market-et-le-lead-time/) | Product Owner, Product Manager, Agile Master, manager | 1.0.0 |
+| [Time to Market / Lead time](mesurer-le-time-to-market-et-le-lead-time/) | Product Owner, Product Manager, Agile Master, manager | 1.0.0 |
 | [Design d'organisation](design-d-organisation/) | Agile Master, coach, manager : quand tu dois réorganiser un service ou passer à l'échelle | 1.0.1 |
 | [Accompagner vers l'autonomie](accompagner-vers-l-autonomie/) | Scrum Master, Agile Master : pour que ton équipe n'ait plus besoin de toi | 1.0.0 |
 | [Piloter l'amélioration continue](piloter-l-amelioration-continue/) | Scrum Master, Agile Master, coach : pour une équipe comme pour tout un ensemble d'équipes | 1.0.1 |
