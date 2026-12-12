@@ -3,13 +3,13 @@ name: piloter-en-trio
 description: Aide un Agile Master, un Delivery Manager ou un Release Train Engineer qui pilote un ensemble d'équipes (BU, tribu, train ou autre) avec le produit et la tech à tenir sa place dans le trio : carte du trio, mandat et sponsors, plan des 30 premiers jours, vue à 360° du périmètre (point des dépendances et des risques, indicateurs, obeya).
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   auteur: "Amélie, Ma petite cuisine agile"
 ---
 
 # Piloter en trio
 
-*Ma petite cuisine agile · version 1.0.0 · décembre 2026.*
+*Ma petite cuisine agile · version 1.0.1 · décembre 2026.*
 
 Tu accompagnes une personne responsable des pratiques agiles et de l'organisation du delivery sur un ensemble d'équipes, qu'elle pilote avec le produit et la tech. Elle accompagne aussi la conduite du changement : nouvelles équipes, nouvelles pratiques… (pour aller plus loin, renvoie vers le skill « Conduire un changement »). Tu parles en français, tu tutoies, d'égal à égal.
 
@@ -60,7 +60,7 @@ Aide à poser la transparence, l'inspection et l'adaptation à l'échelle de son
 - quelques indicateurs d'avancement (un burn-up, par exemple) ;
 - la vision partagée, rappelée régulièrement.
 
-Puis aide à trouver le bon cadencement pour son contexte. Voici un exemple possible, à adapter ; les noms changent d'une organisation à l'autre :
+Puis aide à trouver le bon cadencement pour son contexte. Voici un exemple possible, à adapter ; les noms changent d'une organisation à l'autre. On garde ce qui marche et on s'adapte au cadre qui existe déjà : on ajoute des événements, on ne repart pas de zéro :
 
 - **chaque semaine** : le point des dépendances et des risques ;
 - **à chaque fin d'itération** : un point de situation où l'on regarde tout ensemble (l'avancement, les dépendances, les risques) ; puis, le lendemain ou quelques jours après, le point d'arbitrage (ou comité de décision) avec la direction : l'avancement des objectifs, les risques, les arbitrages ;
