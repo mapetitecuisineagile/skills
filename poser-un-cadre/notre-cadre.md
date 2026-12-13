@@ -8,12 +8,16 @@
 *Pourquoi on existe, ce qu'on apporte.*
 
 
+### Nos rôles
+*Qui fait quoi, qui porte quoi.*
+
+
 ### Cadence et synchro
 *Nos événements, leur rythme, comment on se synchronise.*
 
 
 ### Nos réunions
-*Leurs règles (par exemple : toutes facultatives, chacun juge s'il y apporte de la valeur).*
+*Leurs règles (un exemple parmi d'autres : toutes facultatives, chacun juge s'il y apporte de la valeur).*
 
 
 ### Nos canaux de discussion
@@ -23,9 +27,9 @@
 ### Qui décide de quoi
 *Pour chaque sujet, le niveau de décision.*
 
-| Sujet | Qui décide, et comment |
-|---|---|
-| | |
+| Sujet | Niveau (de « une personne décide seule » à « l'équipe décide ») | Qui décide, et comment |
+|---|---|---|
+| | | |
 
 ### Nos attentes mutuelles
 *Ce que chacun attend des autres.*
@@ -55,3 +59,5 @@
 
 ### Notre Definition of Done
 
+
+*Ce sont des pistes, pas l'expérience. Autorise-toi à te tromper : essaie, observe, adapte à ta sauce.*

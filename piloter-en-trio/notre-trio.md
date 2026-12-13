@@ -5,7 +5,7 @@
 ## Notre périmètre
 
 
-## La carte du trio
+## La carte du trio (proposition, à valider à trois)
 | | Produit | Tech | Organisation |
 |---|---|---|---|
 | Ce que chacun porte | | | |
@@ -15,7 +15,7 @@
 
 **Les zones floues à clarifier :**
 
-## Mon mandat (proposition)
+## Mon mandat (proposition, à discuter avec les sponsors)
 - **Ce que je porte :**
 - **Ce que je peux décider :**
 - **Ce que je peux challenger :**
@@ -23,7 +23,7 @@
 
 **Mes sponsors :**
 
-## Mes 30 premiers jours
+## Mes 30 premiers jours (ou mes 30 prochains)
 | Semaine | Ce que je fais | Pourquoi |
 |---|---|---|
 | 1 | | |
@@ -37,13 +37,13 @@
 - **Les indicateurs d'avancement :**
 - **La vision partagée :**
 
-## Notre cadencement (à adapter)
-| Quand | Quoi | Avec qui |
-|---|---|---|
-| Chaque semaine | Point des dépendances et des risques | |
-| Fin d'itération | Point de situation : on regarde tout ensemble | |
-| Fin d'itération (+ quelques jours) | Point d'arbitrage avec la direction | |
-| Un mois avant la fin du cycle | Préparation de la planification | |
-| Fin de cycle | Revue de cycle, puis comité de décision | |
+## Notre cadencement
+*Les rendez-vous qui existent déjà, et seulement ceux qu'on ajoute.*
+
+| Quand | Quoi | Avec qui | Existe déjà ou nouveau |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
 
 *Ce sont des pistes, pas l'expérience. Autorise-toi à te tromper : essaie, observe, adapte à ta sauce.*

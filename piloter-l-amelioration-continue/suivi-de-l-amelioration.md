@@ -20,4 +20,6 @@
 |---|---|---|---|---|
 | | | | | |
 
-*Une ou deux actions à la fois. On mesure le système, pas les personnes. Ce sont des pistes, pas l'expérience : adapte à ta sauce.*
+*Une ou deux actions à la fois. On mesure le système, pas les personnes.*
+
+*Ce sont des pistes, pas l'expérience. Autorise-toi à te tromper : essaie, observe, adapte à ta sauce.*

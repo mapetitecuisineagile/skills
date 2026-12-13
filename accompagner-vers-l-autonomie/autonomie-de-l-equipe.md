@@ -16,7 +16,7 @@
 
 ## La matrice de compétences
 
-| Compétence | Maîtrise | Apprend | Personne |
+| Compétence | Qui la maîtrise | Qui l'apprend | Tenue par une seule personne ? |
 |---|---|---|---|
 | | | | |
 

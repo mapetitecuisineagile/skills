@@ -6,15 +6,19 @@
 - **L'objectif :**
 - **L'agenda :**
 - **Les règles du jour :**
-- **À distance :** caméra allumée, présence ; si on a autre chose à faire, on prévient et on revient ; on ne vient pas si on ne veut pas venir.
+- **On est là, ou on n'est pas là :** si on a autre chose à faire, on prévient et on revient ; on ne vient pas si on ne veut pas venir.
+- **À distance (à retirer si l'atelier est en salle) :** caméra allumée, présence.
 - **Le check-in :**
 
 ## Mes phrases pour les moments délicats
 - **Ceux qui ne parlent pas :**
 - **Ceux qui parlent trop :**
+- **Le silence qui vaut accord :**
 - **Une tension :**
+- **L'énergie qui baisse :**
 - **Le hors sujet :**
 - **Le temps qui manque :**
+- **Si on me demande mon avis :**
 
 ## Mes plans B
 | Séquence | Si ça ne prend pas | Plan B |

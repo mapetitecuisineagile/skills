@@ -1,16 +1,11 @@
 # Le plan du changement
 
-*Une seule page, à revoir régulièrement avec le sponsor.*
+*Une seule page, à revoir régulièrement avec le sponsor. Pour un petit changement, garde le sens, l'annonce et la carte ADKAR.*
 
 ## Le sens
 - **Pourquoi on change :**
 - **Où l'on va (la vision) :**
 - **Ce qui peut donner envie :**
-
-## L'annonce
-| Qui annonce | À qui | Quand | Avec quels mots | Comment on écoute |
-|---|---|---|---|---|
-| | | | | |
 
 ## La carte d'influence
 | Partie prenante | Influence (forte, moyenne, faible) | Soutient, neutre, résiste | Ce qu'on fait |
@@ -18,6 +13,11 @@
 | | | | |
 
 **Nos alliés (la coalition) :**
+
+## L'annonce
+| Qui annonce | À qui | Quand | Avec quels mots | Comment on écoute |
+|---|---|---|---|---|
+| | | | | |
 
 ## Le plan d'ensemble (Kotter)
 | Étape | Nos actions | Quand |
@@ -32,12 +32,14 @@
 | 8. Ancrer dans la culture | | |
 
 ## Où en est chacun (ADKAR)
+*✓ étape franchie · ◐ en cours · vide sinon.*
+
 | Équipe ou personne | Prise de conscience | Désir | Connaissance | Capacité | Renforcement | Ce qui bloque | Notre action |
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
 ## Le suivi
-- **Indicateurs :**
+- **Indicateurs d'usage (et leur mesure de départ) :**
 - **Point avec le sponsor (rythme) :**
 - **Prochaine mise à jour :**
 

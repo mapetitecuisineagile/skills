@@ -1,23 +1,27 @@
 # Ma roadmap
 
-*Format choisi : … · Mise à jour : à chaque cycle.*
+*Format choisi : … · Mise à jour : …*
 
 ## Les objectifs
 -
 
-## Now / Next / Later (pour les équipes)
-| Maintenant | Ensuite | Plus tard |
-|---|---|---|
-| | | |
+## Vue 1 : … (pour …)
+*À remplir selon le format choisi (par objectifs, Now / Next / Later, par thèmes, orientée résultats…). Plus c'est loin, plus c'est flou.*
 
-## Par objectifs (pour la direction)
-| Période | Objectif | Grandes fonctionnalités | Indicateur |
-|---|---|---|---|
-| | | | |
+## Vue 2 : … (pour …)
+*Si un second public a besoin d'une autre vue.*
+
+## Le travail technique
+-
 
 ## Les vraies dates
 | Échéance | Pourquoi elle est fixe |
 |---|---|
 | | |
+
+## La conversation sur les dates (si besoin)
+- **Ce qu'on peut dater :**
+- **Ce qu'on propose à la place :**
+- **La question à reposer :** qu'est-ce que ces dates doivent vous permettre de décider ?
 
 *Ce sont des pistes, pas l'expérience. Autorise-toi à te tromper : essaie, observe, adapte à ta sauce.*

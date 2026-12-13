@@ -6,6 +6,9 @@
 
 
 ## Ce qu'on fait tous de la même façon
+
+*À décider en atelier avec les équipes. Pour chaque ligne : « Est-ce que cette différence nous empêche de travailler ensemble ? »*
+
 - **Le rythme :**
 - **La Definition of Done minimale :**
 - **Les mots partagés :**
@@ -13,6 +16,9 @@
 - **Autre :**
 
 ## Ce qui reste libre pour chaque équipe
+
+*À décider en atelier.*
+
 -
 
 ## Les bonnes pratiques venues des équipes

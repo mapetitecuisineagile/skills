@@ -1,6 +1,6 @@
 # Nos OKR
 
-*Période : … · Genre : stratégiques / tactiques / produit / conduite du changement · Revus à chaque fin d'itération.*
+*Départ inconnu : note « à mesurer », n'invente pas. Période : … · Genre : stratégiques / tactiques / produit / conduite du changement · Revus à chaque fin d'itération.*
 
 ## Objectif 1 (engagé / ambitieux) · Owner : …
 
@@ -9,6 +9,12 @@
 | | | | | | |
 
 ## Objectif 2 (engagé / ambitieux) · Owner : …
+
+| Résultat clé | Owner | Départ | Cible | Où on en est | Confiance (1 à 10) |
+|---|---|---|---|---|---|
+| | | | | | |
+
+## Objectif 3 (engagé / ambitieux) · Owner : …
 
 | Résultat clé | Owner | Départ | Cible | Où on en est | Confiance (1 à 10) |
 |---|---|---|---|---|---|

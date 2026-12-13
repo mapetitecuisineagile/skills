@@ -11,7 +11,9 @@
 | | | | | |
 
 ## Les risques (criticité = probabilité × impact)
-| Risque | Probabilité | Impact | Criticité | Owner | Prochaine action |
+*Probabilité et impact notés de 1 (faible) à 3 (fort) : la criticité va de 1 à 9. On traite d'abord les risques à 6 ou 9.*
+
+| Risque | Probabilité (1 à 3) | Impact (1 à 3) | Criticité (1 à 9) | Owner | Prochaine action |
 |---|---|---|---|---|---|
 | | | | | | |
 
@@ -19,10 +21,10 @@
 - **Rythme et durée :**
 - **Qui vient :**
 - **Déroulé :**
-- **Ce qui remonte à la direction, et quand :**
+- **Ce qui remonte à la direction (risques à 6 ou 9, avec la demande : décision, capacité, arbitrage), et quand :**
 
 ## À réduire à la source
-| Dépendance qui revient | Piste (découpage, architecture…) | À discuter dans le trio le |
+| Dépendance qui revient | Piste (découpage, architecture…) | À discuter dans le trio (date) |
 |---|---|---|
 | | | |
 

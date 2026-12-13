@@ -14,7 +14,9 @@
 ## Les exceptions (quand ça marche)
 -
 
-## Où j'en suis (0 à 10) :
+## Où j'en suis (0 = le pire moment, 10 = le lendemain du miracle) :
+
+- **Ce qui ferait gagner un point :**
 
 ## Mon petit pas différent
 - **Quoi :**

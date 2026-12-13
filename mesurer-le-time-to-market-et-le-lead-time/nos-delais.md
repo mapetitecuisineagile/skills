@@ -9,9 +9,15 @@
 - **Fin :**
 
 ## La mesure de départ
+*Une dizaine d'éléments récents au moins. Indique si une date est reconstituée ou estimée.*
+
 | Élément | Début | Fin | Durée |
 |---|---|---|---|
 | | | | |
+
+- **Médiane :**
+- **Cas le plus long :**
+- **Comment on la suivra dans le temps :**
 
 ## Le flux
 | Étape | Temps de travail | Temps d'attente |

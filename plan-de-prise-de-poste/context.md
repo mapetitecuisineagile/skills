@@ -10,7 +10,7 @@
 
 
 ## Le framework et la taille
-*Y a-t-il un framework ? Lequel ? Combien de personnes ?*
+*Le framework, s'il y en a un, et le nombre de personnes.*
 
 
 ## Le sponsor
